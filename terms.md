@@ -1,10 +1,19 @@
 # Pocket — Terms of Service
 
-_Last updated: 2026-10-13._
+_Last updated: 2026-12-15._
+
+Pocket is operated by 為善彰之股份有限公司, a company registered in Taiwan
+(unified business number 60618215). Contact:
+[service@pocketone.app](mailto:service@pocketone.app). A Traditional Chinese
+version of these terms is published at
+[pocketone.app/terms](https://pocketone.app/terms). Where the two differ, this
+English text governs.
 
 ## 1. What Pocket is
 
-Pocket is a companion app that lets you operate AI agent runtimes (Claude Code, Codex, Hermes, OpenClaw, Gemini) **running on a Mac you own or control**. Pocket is a remote control and viewer: it does not host the agents and does not provide the AI models. Your conversations, files and agent memory are processed on your own Mac, not on a server we operate — see the [Privacy Policy](./privacy.md) for the two narrow exceptions (the default public route passes through Cloudflare, and Sign in with Apple passes through one fixed host we run).
+Pocket is a companion app that lets you operate AI agent runtimes (Claude Code, Codex, Hermes, OpenClaw, Gemini) **running on a computer you own or control**, or on a cloud host you rent from us. Pocket is a remote control and viewer: it does not host the agents and **does not provide the AI models**. Your conversations, files and agent memory are processed on the machine you connect to. We do operate services of our own — an account service, an optional relay, and cloud hosts — and the [Privacy Policy](./privacy.md) itemises every one of them and what it holds. Read it; it is part of these terms.
+
+Pocket is **not** a tool for accessing computers you do not control. You may pair it only with machines you own or are authorised to operate.
 
 By using Pocket you agree to these terms. If you do not agree, do not use the app.
 
@@ -27,7 +36,9 @@ Do not use Pocket to break the law, to attack systems you do not own, or in a wa
 
 ## 4. Free and paid features
 
-Pocket's core features are free. Some capabilities may be offered as an optional paid subscription. If and when a subscription is offered:
+Pocket's core features are free: pairing with a computer you already run costs nothing. Paid subscriptions are offered for additional capability (currently Pocket Pro, which includes the relay and push delivery). Cloud hosts are announced but **not on sale** at the time of writing; when they are offered, their terms and data handling will be published before purchase.
+
+For paid subscriptions:
 
 - Prices, billing period, and included features will be shown in the app before purchase.
 - Purchases are processed by Apple through your App Store account. Payment, renewal, and cancellation are handled by Apple under the Apple Media Services Terms.
@@ -59,7 +70,7 @@ You may stop using Pocket at any time by deleting it. We may suspend or disconti
 
 ## 10. Open-source components
 
-Pocket incorporates open-source software under its respective licences; those licences govern those components. Attribution and licence information is available on request at [m@tsai.cash](mailto:m@tsai.cash).
+Pocket incorporates open-source software under its respective licences; those licences govern those components. Attribution and licence information is available on request at [service@pocketone.app](mailto:service@pocketone.app).
 
 ## 11. Governing law
 
@@ -67,4 +78,5 @@ These terms are governed by the laws of Taiwan (R.O.C.), without regard to confl
 
 ## 12. Contact
 
-[m@tsai.cash](mailto:m@tsai.cash)
+為善彰之股份有限公司 (Taiwan unified business number 60618215)
+[service@pocketone.app](mailto:service@pocketone.app)
