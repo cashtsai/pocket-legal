@@ -2,7 +2,7 @@
 
 _Last updated: 2026-12-15._
 
-Pocket is operated by 為善彰之股份有限公司, a company registered in Taiwan
+Pocket is operated by 為善彰之股份有限公司 (Shan Corp. Ltd.), a company registered in Taiwan
 (unified business number 60618215). Contact:
 [service@pocketone.app](mailto:service@pocketone.app). A Traditional Chinese
 version of these terms is published at
@@ -78,5 +78,5 @@ These terms are governed by the laws of Taiwan (R.O.C.), without regard to confl
 
 ## 12. Contact
 
-為善彰之股份有限公司 (Taiwan unified business number 60618215)
+為善彰之股份有限公司 (Shan Corp. Ltd.), Taiwan unified business number 60618215
 [service@pocketone.app](mailto:service@pocketone.app)

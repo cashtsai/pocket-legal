@@ -2,7 +2,7 @@
 
 _Last updated: 2026-12-15._
 
-Pocket is operated by 為善彰之股份有限公司, a company registered in Taiwan
+Pocket is operated by 為善彰之股份有限公司 (Shan Corp. Ltd.), a company registered in Taiwan
 (unified business number 60618215). Contact: [service@pocketone.app](mailto:service@pocketone.app).
 A Traditional Chinese version of this policy is published at
 [pocketone.app/privacy](https://pocketone.app/privacy). Where the two differ,
@@ -226,6 +226,37 @@ If you join via TestFlight, Apple shares anonymised crash reports and the email 
 ## Third-party components
 
 Pocket is built on open-source software, used under its respective licences. Attribution and licence information for those components is available on request at [service@pocketone.app](mailto:service@pocketone.app).
+
+## This website
+
+The sections above are about the apps. The website that publishes this policy,
+pocketone.app, is a separate thing, and this is what it does.
+
+The site is hosted for us by Lovable, and we use the visitor analytics that come
+with that hosting. On every page a first-party script (`/__l5e/events.js`)
+records the page you opened, the referrer that brought you, any UTM parameters
+on the address, your browser window size, and an in-memory session identifier
+that lets consecutive page views be counted as one visit. It posts those to
+`pocketone.app/__l5e/trackevents`, which our host proxies on our behalf. The
+session identifier is not connected to a Pocket ID account, and we do not use
+these figures to identify individual visitors.
+
+What the site does not do, as published today:
+
+- **No cookies.** The site sets none. That is why you are never asked to accept
+  any.
+- **No browser storage.** Nothing is written to `localStorage` or
+  `sessionStorage`.
+- **No session replay.** The analytics script is capable of recording a replay
+  of a visit. That mode is switched off here and we have not turned it on.
+- **No third-party trackers.** No advertising pixels, no Google Analytics, no
+  Meta pixel. Every script and image the site loads is served from
+  pocketone.app itself.
+
+One page reaches further. When you open the Traditional Chinese FAQ, your
+browser fetches the current answers from `admin.pocketone.app/api/faq`. That is
+a public request carrying no credentials, and the server we run there sees the
+same network information described under "Network connections".
 
 ## Changes
 
